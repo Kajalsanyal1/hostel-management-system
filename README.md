@@ -76,7 +76,7 @@ hostel-management-system/
     ├── ER_diagram.png
     ├── All_students.png
     ├── fee_status.png
-    └── pendingfee.png
+    └── pending_fees.png
 ```
 
 ## Author 
